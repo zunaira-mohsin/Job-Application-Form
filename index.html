@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="https://formsubmit.co/zunairamohsin76@gmail.com" method="POST"enctype="multipart/form-data">
+        <fieldset >
+    <legend><b><i><h1>Job Application Form</h1></i></b></legend>
+    <label for="Fullname"><b>Full Name :</b></label>
+    <input type="text" name="Fullname"placeholder="Enter your full name"required><br><br>
+     <label for="email"> <b>Email :</b></label>
+    <input type="email" name="email" placeholder="Enter your email"required>
+    <br><br>
+     <label for="password"> <b>Password :</b></label>
+    <input type="password" name="password" placeholder="Create Password"required maxlength="8">
+    <br><br>
+     <label for="number"> <b>Contact Number :</b></label>
+     <input type="tel" name="number" placeholder="Contact Number"required maxlength="11"><br><br>
+     <label for="age"> <b>Age:</b></label>
+    <input type="number" name="age" placeholder="Enter your age"required>
+      <br><br>
+     <label for="date Of Birth"> <b>Date Of Birth:</b></label>
+    <input type="date" name="dateOfBirth">
+     <br><br>
+     <label for="gender"> <b>Gender:</b></label>
+     <input type="radio" name="gender"value="Male"required>Male
+     <input type="radio" name="gender" value="Female"required>Female
+       <br><br>
+     <textarea name="adress" cols="30" rows="5"placeholder="Enter Your Adress"required></textarea>
+      <br><br>
+     <label for="city"> <b>City:</b></label>
+     <select name="city"required>
+      <option value="">Select City</option>
+        <option value="Karachi">Karachi</option>
+        <option value="Lahore">Lahore</option>
+        <option value="Islamabad">Islamabad</option>
+        <option value="Faisalabad">Faisalabad</option>
+        <option value="Rawalpindi">Rawalpindi</option>
+        <option value="Multan">Multan</option>
+        <option value="Quetta">Quetta</option>
+     </select><br><br>
+     <label for="jobrole"><b>Job Role :</b></label>
+<select name="jobrole" required>
+    <option value="">Select Job Role</option>
+    <option value="HR">HR</option>
+    <option value="Web Developer">Web Developer</option>
+    <option value="Graphic Designer">Graphic Designer</option>
+    <option value="Data Entry Operator">Data Entry Operator</option>
+</select>
+     <br><br>
+     <label for="skills"> <b>Skills:</b></label>
+     <input type="checkbox"  name="skills[]" value="HTML">HTML
+     <input type="checkbox" name="skills[]"value="CSS">CSS
+        <input type="checkbox" name="skills[]"value="JavaScript">JavaScript
+  <input type="checkbox" name="skills[]"value="MS Excel">MS Excel <br>
+ <input type="checkbox" name="skills[]"value="Communication Skills">Communication Skills 
+  <input type="checkbox" name="skills[]"value="Graphic Design">Graphic Design
+  <input type="checkbox" name="skills[]"value="Problem Solving">Problem Solving
+   <br><br>
+     <label for="Experience"> <b>Work Experience :</b></label>
+     <select name=" Work Experience"required>
+      <option value="">Select Work Experience</option>
+        <option value="Fresher (No Experience)">Fresher (No Experience)</option>
+        <option value="1–2 Years">1–2 Years</option>
+        <option value="3–5 Years">3–5 Years</option>
+        <option value="5+ Years">5+ Years</option>
+     </select>
+     <br><br>
+     <label for="Salary"> <b>Expected Salary:</b></label>
+     <input type="number" name="Expected Salary"placeholder="Expected Salary"required >
+      <br><br>
+     <label for="linkedinProfile"> <b>LinkedIn Profile :</b></label>
+     <input type="url" name="linkedin Profile" placeholder="LinkedIn Profile ">
+     <br><br>
+     <label for="ReferenceName"> <b>Reference Name :</b></label>
+     <input type="text" name="Reference Name" placeholder="Reference Name">
+     <br><br>
+     <label for="education"> <b>Education :</b></label>
+     <select name=" education"required>
+     <option value="Select Education">Select Education</option>
+     <option value="Matric">Matric</option>
+     <option value="Intermediate">Intermediate</option>
+     <option value="Diploma">Diploma</option>
+     <option value="Bachelor's Degree">Bachelor's Degree</option>
+     <option value="Master's Degree">Master's Degree</option>
+     <option value="MPhil">MPhil</option>
+     <option value="PhD">PhD</option>
+     </select>
+     <br><br>
+      <label for="CV"> <b>Upload CV:</b></label>
+     <input type="file" name="CV"required>
+      <br><br>
+     <textarea name="About yourSelf" cols="50" rows="10"placeholder="About Yourself"required></textarea><br><br>
+     <button type="reset">Reset</button>
+     <button type="submit">Submit</button>
+</fieldset>
+    </form>
+</body>
+</html>
